@@ -1,0 +1,1 @@
+This doc answers how to model a dynamic system inside the brax. 
